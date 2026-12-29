@@ -1,151 +1,124 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,45:111B35,100:29204A&text=SAI%20SATYAPRIYA&fontSize=48&fontColor=E8EAF6&fontAlignY=38&desc=PHYSICS%20%20%7C%20%20THEORETICAL%20SCIENCE%20%20%7C%20%20COSMOS&descSize=12&descAlignY=58&animation=fadeIn"/>
+<!-- SPACE BANNER -->
+
+<img width="100%" height="220" src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=90" />
+
+<h1 align="center">SAI SATYAPRIYA</h1>
+
+### PHYSICS UNDERGRADUATE | ASPIRING PHYSICIST
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=B9A5FF&center=true&vCenter=true&width=600&lines=Exploring+Quantum+Mechanics;Studying+Quantum+Field+Theory;Discovering+Astrophysics;Understanding+the+Universe"/>
 
 <br/>
 
-<p>
-  <i>“The universe is written in the language of mathematics.”</i>
-</p>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=9B9FCB&center=true&vCenter=true&width=600&lines=Exploring+the+Quantum+World;Understanding+the+Fabric+of+Spacetime;Studying+Fields%2C+Particles+%26+the+Cosmos;Driven+by+Curiosity+and+Mathematics"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/UNDERGRADUATE-PHYSICS-111B35?style=flat-square&labelColor=080D1B"/>
-<img src="https://img.shields.io/badge/UNIVERSITY-RAVENSHAW-111B35?style=flat-square&labelColor=080D1B"/>
+<i>"The universe is written in the language of mathematics."</i>
 
 </div>
 
 ---
 
-<h2 align="center">01 &nbsp; ABOUT ME</h2>
+## 01. ABOUT ME
 
-I am an undergraduate Physics student at **Ravenshaw University, Cuttack**, fascinated by the mathematical structures and fundamental principles that govern our universe.
+I am an undergraduate Physics student at **Ravenshaw University, Cuttack**, fascinated by the fundamental principles governing the universe.
 
-My curiosity extends from the microscopic world of quantum phenomena to the large-scale structure and evolution of the cosmos.
-
-I am particularly interested in exploring the theoretical foundations of modern physics and developing a deeper understanding of nature through mathematics.
+My interests lie in theoretical physics, mathematical structures and understanding nature from the quantum scale to the cosmos.
 
 ---
 
-<h2 align="center">02 &nbsp; AREAS OF INTEREST</h2>
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### QUANTUM MECHANICS
-
-<img src="https://img.shields.io/badge/Quantum_Theory-151B32?style=flat-square"/>
-
-The microscopic world, wave functions, operators and quantum phenomena.
-
-</td>
-<td width="50%" align="center">
-
-### QUANTUM FIELD THEORY
-
-<img src="https://img.shields.io/badge/Field_Theory-151B32?style=flat-square"/>
-
-Quantum fields, elementary particles and the foundations of interactions.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-### ASTROPHYSICS
-
-<img src="https://img.shields.io/badge/Stellar_Physics-151B32?style=flat-square"/>
-
-Stars, black holes, gravitational phenomena and the evolution of celestial objects.
-
-</td>
-<td width="50%" align="center">
-
-### COSMOLOGY
-
-<img src="https://img.shields.io/badge/Universe-151B32?style=flat-square"/>
-
-Spacetime, the early universe, dark matter and the evolution of the cosmos.
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">03 &nbsp; THE MATHEMATICS OF NATURE</h2>
+## 02. AREAS OF INTEREST
 
 <div align="center">
 
-<sub>Some of the beautiful mathematical ideas behind modern physics</sub>
+<img src="https://img.shields.io/badge/QUANTUM_MECHANICS-17152D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASTROPHYSICS-17152D?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://latex.codecogs.com/svg.image?i%5Chbar%5Cfrac%7B%5Cpartial%20%5Cpsi%7D%7B%5Cpartial%20t%7D%3D%5Chat%7BH%7D%5Cpsi" />
+<img src="https://img.shields.io/badge/QUANTUM_FIELD_THEORY-17152D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/COSMOLOGY-17152D?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://latex.codecogs.com/svg.image?G_%7B%5Cmu%5Cnu%7D%2B%5CLambda%20g_%7B%5Cmu%5Cnu%7D%3D%5Cfrac%7B8%5Cpi%20G%7D%7Bc%5E4%7DT_%7B%5Cmu%5Cnu%7D" />
-
-<br/><br/>
-
-<img src="https://latex.codecogs.com/svg.image?%5Cmathcal%7BL%7D_%7B%5Cmathrm%7BQED%7D%7D%3D%5Cbar%7B%5Cpsi%7D%28i%5Cgamma%5Em%5CD_mu-m%29%5Cpsi-%5Cfrac%7B1%7D%7B4%7DF_%7B%5Cmu%5Cnu%7DF%5E%7B%5Cmu%5Cnu%7D" />
+<img src="https://img.shields.io/badge/THEORETICAL_PHYSICS-17152D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MATHEMATICAL_PHYSICS-17152D?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<h2 align="center">04 &nbsp; SCIENTIFIC TOOLKIT</h2>
+## 03. THE MATHEMATICS OF NATURE
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=latex,python,github,vscode&theme=dark"/>
+**Schrödinger Equation**
 
-<br/><br/>
+<img src="https://latex.codecogs.com/svg.image?i%5Chbar%5Cfrac%7B%5Cpartial%20%5Cpsi%7D%7B%5Cpartial%20t%7D%3D%5Chat%7BH%7D%5Cpsi"/>
 
-<img src="https://img.shields.io/badge/SCILAB-Scientific_Computing-151B32?style=flat-square"/>
-<img src="https://img.shields.io/badge/LATEX-Technical_Writing-151B32?style=flat-square"/>
+<br/>
+
+**Einstein Field Equation**
+
+<img src="https://latex.codecogs.com/svg.image?G_%7B%5Cmu%5Cnu%7D%2B%5CLambda%20g_%7B%5Cmu%5Cnu%7D%3D%5Cfrac%7B8%5Cpi%20G%7D%7Bc%5E4%7DT_%7B%5Cmu%5Cnu%7D"/>
+
+<br/>
+
+**Dirac Equation**
+
+<img src="https://latex.codecogs.com/svg.image?%28i%5Cgamma%5E%5Cmu%5Cpartial_%5Cmu-m%29%5Cpsi%3D0"/>
 
 </div>
 
 ---
 
-<h2 align="center">05 &nbsp; CURRENT EXPLORATION</h2>
+## 04. SCIENTIFIC TOOLKIT
 
-- Foundations and mathematical formalism of quantum mechanics.
-- Quantum fields and elementary particle physics.
-- Stellar evolution and relativistic astrophysics.
-- Mathematical methods for theoretical physics.
-- Computational approaches to physical problems.
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,latex,github,vscode&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/SCILAB-Scientific_Computing-17152D?style=flat-square"/>
+<img src="https://img.shields.io/badge/LATEX-Technical_Writing-17152D?style=flat-square"/>
+
+</div>
 
 ---
 
-<h2 align="center">06 &nbsp; FIND ME HERE</h2>
+## 05. CURRENT EXPLORATION
+
+- Foundations of Quantum Mechanics
+- Quantum Fields and Particle Physics
+- Stellar Evolution and Astrophysics
+- Cosmology and the Large-Scale Universe
+- Mathematical Methods in Theoretical Physics
+
+---
+
+## 06. CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/SaiSatyapriya">
-<img src="https://img.shields.io/badge/GITHUB-My_Profile-171B35?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-18152D?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/sai-satyapriya-8a0234304">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-171B35?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/sai-satyapriya-8a0234304?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<img src="https://img.shields.io/badge/LinkedIn-18152D?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/sai_satyapriya">
-<img src="https://img.shields.io/badge/INSTAGRAM-Follow-171B35?style=for-the-badge&logo=instagram&logoColor=white"/>
+<a href="https://www.instagram.com/saisatyapriya_/">
+<img src="https://img.shields.io/badge/Instagram-18152D?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<sub>Learning the laws of nature, one equation at a time.</sub>
+<i>Learning the laws of nature, one equation at a time.</i>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:29204A,55:111B35,100:050816&height=120&section=footer"/>
+<img width="100%" src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80"/>
 
 </div>
